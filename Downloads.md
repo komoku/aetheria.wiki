@@ -13,15 +13,21 @@ Each version comes in three distributions:
 
 # Latest version #
 
-The latest version is 1.3.5, released 2015-02-08.
+The latest version is 1.3.6, released 2017-03-04.
+
+  * [Developer's Kit](http://www.caad.es/aetheria/downloads/AgeDevelopersKit-1.3.6-201703041926.zip)
+  * [Player's Kit](http://www.caad.es/aetheria/downloads/AgePlayersKit-1.3.6-201703041926.zip)
+  * [Minimal Player's Kit](http://www.caad.es/aetheria/downloads/AgeMinimal-1.3.6-201703041926.zip)
+
+# Not so latest versions #
+
+The next to latest version is 1.3.5, released 2015-02-08.
 
   * [Developer's Kit](http://www.caad.es/aetheria/downloads/AgeDevelopersKit-1.3.5-201502081539.zip)
   * [Player's Kit](http://www.caad.es/aetheria/downloads/AgePlayersKit-1.3.5-201502081539.zip)
   * [Minimal Player's Kit](http://www.caad.es/aetheria/downloads/AgeMinimal-1.3.5-201502081539.zip)
 
-# Not so latest versions #
-
-The next to latest version is 1.3.4, released 2014-11-01.
+The next to the next to latest version is 1.3.4, released 2014-11-01.
 
   * [Developer's Kit](http://www.caad.es/aetheria/downloads/AgeDevelopersKit-1.3.4-201411011654.zip)
   * [Player's Kit](http://www.caad.es/aetheria/downloads/AgePlayersKit-1.3.4-201411011654.zip)
